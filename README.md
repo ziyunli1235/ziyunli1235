@@ -1,5 +1,7 @@
 # Kairo Lab
 
+I'm ziyunli_, and I worked on Kairo Agents/KN Ticket/401 Helper.
+
 A small studio building Discord bots and AI agents, and running our own models.
 
 Website: https://kairolab.lol
